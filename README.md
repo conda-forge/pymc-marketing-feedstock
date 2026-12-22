@@ -192,4 +192,5 @@ Feedstock Maintainers
 * [@maresb](https://github.com/maresb/)
 * [@ricardoV94](https://github.com/ricardoV94/)
 * [@twiecki](https://github.com/twiecki/)
+* [@williambdean](https://github.com/williambdean/)
 

@@ -1,6 +1,6 @@
 {% set python_min = "3.12" %}
 {% set name = "pymc-marketing" %}
-{% set version = "1.6.0" %}
+{% set version = "1.6.1" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: b365b1403e12d4bf866fd9f10e8bfb8053072ecf5705e785a19064cdf5417da2
+  sha256: 94f4f53d36d7764797e6f25709f19a0b67c0aa0ef3cd9190d8dbcab3a42bc210
 
 build:
   noarch: python
